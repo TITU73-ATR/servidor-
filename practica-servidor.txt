@@ -23,3 +23,22 @@ git add .
 
 git commit -m "practica de entrada de proyecto del servidor y vender cosas"
 
+9. crear un repositorioen github, en mi perfil 
+
+git remote add origin https://github.com/TITU73-ATR/servidor-.git
+
+10.vincular mi repo local con el repo en github
+
+11. enviamos el codigo a github
+
+   git push origin master 
+
+12. iniciamos sesion en nuestro perfil de Render 
+
+13. creamos un nuevo proyecto
+
+14. agregamoos un nuevo servidorde web static 
+
+15. vinculamos nuestro repo de git hub a Render
+
+16. colocamo un ponto en el publish directory y despues click en deplay
