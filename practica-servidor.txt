@@ -1,0 +1,25 @@
+practica 01- segundo semetre - servidor 
+
+
+1. creamos la carpeta llamada servidor
+
+2. creamos un archivo index.html
+
+3. creamos un archivo de estillos index.css
+
+4. creamos una pagaina web con la IA para un negocio de ropa
+
+5. sepramos los estillos de html al css
+
+6. inciar un repositorio git en el proyecto local. el terminal 
+
+git init
+
+7. agregamoos los cambios en el repositorio local 
+
+git add .
+
+8.colocamos un ,mensaje en el repositorio 
+
+git commit -m "practica de entrada de proyecto del servidor y vender cosas"
+
